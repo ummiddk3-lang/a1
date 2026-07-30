@@ -1,0 +1,25 @@
+:root{--bg:#ebe5da;--panel:#f7f2e9;--ink:#101923;--muted:#667078;--gold:#a66d2a;--line:#c9c0b1}
+body{background:var(--bg);color:var(--ink);font-family:"Trebuchet MS",Arial,sans-serif}
+h1,h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.035em}
+.kicker,small{color:var(--gold);font-weight:800}
+header{height:104px;background:rgba(235,229,218,.96);position:sticky;top:0;backdrop-filter:blur(12px)}
+header:after{content:"";position:absolute;left:5vw;right:5vw;bottom:10px;border-bottom:1px solid var(--line)}
+header nav a{color:var(--ink)}.logo span{color:var(--gold)}
+.hero{min-height:760px;grid-template-columns:48% 52%;background:linear-gradient(90deg,#ebe5da 0 48%,#132232 48%)}
+.hero>div{padding:7vw 5vw}.hero figure{height:760px;margin:38px 4vw 38px 0;box-shadow:0 28px 70px #07111c55}
+.hero figure:before{content:"CUT  /  CLOTH  /  CHARACTER";position:absolute;z-index:2;top:22px;left:22px;color:#fff;font-size:11px;letter-spacing:.22em}
+.hero h1 em{color:var(--gold)}.button,.gold{background:var(--gold);color:#fff}
+.ticker{background:#132232;color:#d5c7b4;border:0;padding:18px}
+.intro{background:#f7f2e9}.mosaic{background:#f7f2e9}.mosaic a{border:12px solid #ebe5da}
+.mosaic b{color:white}.dark-split{background:#132232;color:#f7f2e9}.dark-split>img{object-position:center}
+.product-grid article{border-top:2px solid var(--gold);background:#f7f2e9;padding:14px}
+.product-grid article:nth-child(3n+2){transform:translateY(28px)}
+.cards a{background:#132232;color:#fff}.cards p{color:#c8cbd0}
+.quote{background:#a66d2a;color:white}.page-hero{background:#132232;color:#fff;padding-top:7vw}
+.filters button{color:var(--ink);border-color:#a99e8e}.filters button:hover,.filters .on{background:#132232;color:#fff}
+.editorial,.contact{background:#f7f2e9}.article,.policy{background:#f7f2e9;box-shadow:0 18px 60px #14202b12;margin-top:5vw;margin-bottom:5vw}
+.article p,.article .lead{color:#3f4950}.article-note{background:#e6ded1}
+input,textarea{background:#fff;color:var(--ink);border-color:#bfb5a5}
+footer{background:#0d1721;border:0}footer h3{color:#d7a85f}.legal{background:#091018}
+.cookie{background:#f7f2e9}.cookie .gold{background:var(--gold)}
+@media(max-width:800px){header nav{background:#132232}header nav a{color:#fff}.hero{grid-template-columns:1fr;background:#ebe5da}.hero figure{margin:0;height:500px}.product-grid article:nth-child(3n+2){transform:none}}
